@@ -1,0 +1,93 @@
+/* General Page Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: white;
+}
+
+/* Main Container */
+.container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 40px 0;
+}
+
+/* About Section */
+.about h1 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.about p {
+    font-size: 16px;
+    color: grey;
+    max-width: 600px;
+    margin: auto;
+}
+
+/* Profile Image */
+.profile img {
+    width: 200px;
+    height: 200px;
+    margin-top: 30px;
+    border-radius: 50px;
+    opacity: 0.9;
+    object-fit: cover;
+}
+
+/* Skills Section */
+.skills {
+    margin-top: 50px;
+}
+
+.skill h2 {
+    margin-bottom: 20px;
+}
+
+.skill {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    margin: 10px auto;
+    width: 220px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+/* Hover Effect */
+.skill:hover {
+    transform: scale(1.1);
+    background-color: #444;
+}
+
+/* Button */
+.action {
+    margin-top: 40px;
+}
+
+.btn {
+    text-decoration: none;
+    background-color: #0066ff;
+    color: white;
+    padding: 12px 35px;
+    border-radius: 10px;
+    transition: background-color 0.3s ease, letter-spacing 0.3s ease;
+}
+
+/* Button Hover */
+.btn:hover {
+    background-color: #0047b3;
+    letter-spacing: 2px;
+}
+
+/* Footer */
+.footer {
+    margin-top: 60px;
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    
+}
